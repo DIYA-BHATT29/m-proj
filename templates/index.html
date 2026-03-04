@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Financial Advisor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="top-controls">
+        <button id="theme-toggle">🌙</button>
+        <button id="clear-chat">🗑 Clear</button>
+        <button id="export-chat">📄 Export</button>
+    </div>
+
+    <div id="chat-box"></div>
+
+    <div id="thinking-text" class="thinking">Thinking...</div>
+
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="Ask about finance, stock AAPL, portfolio AAPL:50,TSLA:50..." />
+        <button id="send-btn">Send</button>
+    </div>
+
+</div>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,6 +1,8 @@
-flask
+
 openai
-python-dotenv
-gunicorn
-reportlab
+Flask
 requests
+python-dotenv
+yfinance
+reportlab
+gunicorn
